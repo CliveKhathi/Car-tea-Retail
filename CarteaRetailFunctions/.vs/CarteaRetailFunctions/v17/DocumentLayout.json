@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RC_Student_Lab\\Desktop\\ST10468419_CLDV7112_PRACTICUM\\CarteaRetailFunctions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF0818-5E36-4118-94EC-91D7DF7B4777}|CarteaRetailFunctions\\CarteaRetailFunctions.csproj|c:\\users\\rc_student_lab\\desktop\\st10468419_cldv7112_practicum\\cartearetailfunctions\\cartearetailfunctions\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EF0818-5E36-4118-94EC-91D7DF7B4777}|CarteaRetailFunctions\\CarteaRetailFunctions.csproj|solutionrelative:cartearetailfunctions\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\Users\\RC_Student_Lab\\Desktop\\ST10468419_CLDV7112_PRACTICUM\\CarteaRetailFunctions\\CarteaRetailFunctions\\Function1.cs",
+              "RelativeDocumentMoniker": "CarteaRetailFunctions\\Function1.cs",
+              "ToolTip": "C:\\Users\\RC_Student_Lab\\Desktop\\ST10468419_CLDV7112_PRACTICUM\\CarteaRetailFunctions\\CarteaRetailFunctions\\Function1.cs",
+              "RelativeToolTip": "CarteaRetailFunctions\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:51:23.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
