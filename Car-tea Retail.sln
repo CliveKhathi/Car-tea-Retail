@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Car-tea Retail", "Car-tea Retail\Car-tea Retail.csproj", "{04083409-E59D-402D-9A19-495C7BE859EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Functions", "Functions\Functions.csproj", "{E486E2CA-93BB-46B1-85FD-71144DE90DE7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04083409-E59D-402D-9A19-495C7BE859EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04083409-E59D-402D-9A19-495C7BE859EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04083409-E59D-402D-9A19-495C7BE859EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04083409-E59D-402D-9A19-495C7BE859EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E486E2CA-93BB-46B1-85FD-71144DE90DE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E486E2CA-93BB-46B1-85FD-71144DE90DE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E486E2CA-93BB-46B1-85FD-71144DE90DE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E486E2CA-93BB-46B1-85FD-71144DE90DE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {75B57023-6DB0-4AEB-B8C5-A62781770F06}
+	EndGlobalSection
+EndGlobal
